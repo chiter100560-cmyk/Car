@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Working Record</title>
+<meta name="claude:search" content="The working record for a two-person mobile car detailing and window tint business in Coral Springs, Florida. Front page linking four documents: the legal setup checklist, the customer complaint map, the window tint film and law reference, and verified film supplier prices. Reads like a small business operations binder.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+
+<style>
+:root{
+  --bg:#EDEFEE; --surface:#FFFFFF; --surface-2:#F6F7F6;
+  --ink:#15201E; --ink-2:#55625F; --ink-3:#808C89;
+  --rule:#D6DBD8; --rule-2:#E6EAE8;
+  --accent:#0D5F53; --accent-soft:#E2EFEC;
+  --signal:#8F5400; --signal-soft:#FAEEDA;
+  --danger:#8F2D1D; --danger-soft:#F8E5E0;
+  --shadow:0 1px 2px rgba(21,32,30,.05), 0 8px 24px -16px rgba(21,32,30,.22);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#101614; --surface:#17201E; --surface-2:#1D2725;
+    --ink:#E6EBE9; --ink-2:#A0AEAA; --ink-3:#74827E;
+    --rule:#2A3634; --rule-2:#212B29;
+    --accent:#4FC1AC; --accent-soft:#16302B;
+    --signal:#E0A952; --signal-soft:#33270F;
+    --danger:#E58873; --danger-soft:#351913;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -16px rgba(0,0,0,.7);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#101614; --surface:#17201E; --surface-2:#1D2725;
+  --ink:#E6EBE9; --ink-2:#A0AEAA; --ink-3:#74827E;
+  --rule:#2A3634; --rule-2:#212B29;
+  --accent:#4FC1AC; --accent-soft:#16302B;
+  --signal:#E0A952; --signal-soft:#33270F;
+  --danger:#E58873; --danger-soft:#351913;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -16px rgba(0,0,0,.7);
+}
+*{box-sizing:border-box}
+body{background:var(--bg); color:var(--ink);
+  font-family:"Source Serif 4", Georgia, serif; font-size:17px; line-height:1.62;
+  margin:0; padding:0 20px 96px; -webkit-font-smoothing:antialiased}
+.wrap{max-width:760px; margin:0 auto}
+h1,h2,h3,h4{font-family:Archivo, "Helvetica Neue", Arial, sans-serif}
+.mono,.chip,.eyebrow,.num{font-family:"IBM Plex Mono", ui-monospace, Menlo, monospace}
+h1{font-size:clamp(2.4rem,7vw,3.4rem); line-height:1.02; font-weight:800; letter-spacing:-.025em; margin:0; text-wrap:balance}
+h2{font-size:1.42rem; font-weight:700; letter-spacing:-.012em; line-height:1.2; margin:0; text-wrap:balance}
+h3{font-size:1.04rem; font-weight:700; margin:0; text-wrap:balance}
+h4{font-size:.82rem; font-weight:700; letter-spacing:.09em; text-transform:uppercase; color:var(--ink-3); margin:0}
+p{margin:0}
+a{color:var(--accent); text-underline-offset:2px}
+strong{font-weight:600}
+.eyebrow{font-size:.7rem; font-weight:500; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-3)}
+.lede{font-size:1.12rem; color:var(--ink-2)}
+.small{font-size:.92rem; color:var(--ink-2)}
+.tiny{font-size:.78rem; color:var(--ink-3); line-height:1.5}
+section{display:flex; flex-direction:column; gap:20px}
+.sections{display:flex; flex-direction:column; gap:56px; margin-top:56px}
+.shead{display:flex; align-items:baseline; gap:14px; padding-bottom:12px; border-bottom:2px solid var(--ink)}
+.shead .num{font-size:.78rem; font-weight:600; color:var(--accent); letter-spacing:.06em; flex:none}
+header{padding:44px 0 0; display:flex; flex-direction:column; gap:14px}
+.rule-heavy{height:5px; background:var(--ink); width:64px; border-radius:1px}
+.chip{display:inline-flex; align-items:center; font-size:.66rem; font-weight:600; letter-spacing:.08em;
+  text-transform:uppercase; padding:3px 8px; border-radius:3px; background:var(--surface-2);
+  color:var(--ink-2); border:1px solid var(--rule); white-space:nowrap}
+.chip.hot{background:var(--danger-soft); color:var(--danger); border-color:transparent}
+.chip.fl{background:var(--signal-soft); color:var(--signal); border-color:transparent}
+.chip.win{background:var(--accent-soft); color:var(--accent); border-color:transparent}
+.card{background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:20px;
+  box-shadow:var(--shadow); display:flex; flex-direction:column; gap:12px}
+.card.amber{border-left:4px solid var(--signal)}
+.card.win{border-left:4px solid var(--accent)}
+.card.red{border-left:4px solid var(--danger)}
+.cards{display:flex; flex-direction:column; gap:14px}
+.rulebox{background:var(--accent-soft); border-radius:3px; padding:12px 14px; display:flex; flex-direction:column; gap:5px}
+.rulebox h4{color:var(--accent)}
+.note{background:var(--signal-soft); border-radius:4px; padding:16px 18px; display:flex; flex-direction:column; gap:7px}
+.note h4{color:var(--signal)}
+.stop{background:var(--danger-soft); border-radius:4px; padding:16px 18px; display:flex; flex-direction:column; gap:7px}
+.stop h4{color:var(--danger)}
+.etop{display:flex; flex-wrap:wrap; align-items:center; gap:9px}
+ul.plain,ol.plain{margin:0; padding-left:1.15em; display:flex; flex-direction:column; gap:7px}
+.tablewrap{overflow-x:auto; border:1px solid var(--rule); border-radius:4px; background:var(--surface); box-shadow:var(--shadow)}
+table{border-collapse:collapse; width:100%; font-size:.92rem}
+th,td{text-align:left; padding:10px 14px; border-bottom:1px solid var(--rule-2); vertical-align:top}
+th{font-family:Archivo,sans-serif; font-size:.72rem; letter-spacing:.09em; text-transform:uppercase;
+  color:var(--ink-3); font-weight:700; background:var(--surface-2); white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+td.n{font-family:"IBM Plex Mono",monospace; font-variant-numeric:tabular-nums; white-space:nowrap}
+.step{display:grid; grid-template-columns:auto 1fr; gap:16px; align-items:start;
+  background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:20px; box-shadow:var(--shadow)}
+.wk{font-family:"IBM Plex Mono",monospace; font-size:.8rem; font-weight:600; color:var(--accent);
+  line-height:1.2; padding-top:3px; white-space:nowrap}
+.sbody{display:flex; flex-direction:column; gap:11px; min-width:0}
+.gate{border-left:3px solid var(--accent); padding:2px 0 2px 14px; font-size:.92rem; color:var(--ink-2)}
+footer{margin-top:64px; padding-top:24px; border-top:1px solid var(--rule); display:flex; flex-direction:column; gap:10px}
+@media (max-width:560px){
+  body{font-size:16px; padding:0 15px 72px}
+  .card,.note,.stop,.step{padding:15px} .step{gap:12px} .sections{gap:44px}
+  th,td{padding:9px 11px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+<div class="wrap">
+
+<header>
+  <div class="rule-heavy"></div>
+  <p class="eyebrow">Mobile detailing &amp; window tint &middot; Coral Springs, Florida 33067</p>
+  <h1>The Working Record</h1>
+  <p class="lede">Four documents. Everything decided, researched and verified so far &mdash; the legal setup, what customers complain about, the tint trade, and what film actually costs.</p>
+</header>
+
+<div class="sections">
+
+<section>
+  <div class="cards">
+
+    <a class="card win" href="playbook.html" style="text-decoration:none;color:inherit">
+      <div class="etop"><span class="chip win">Step 2 &middot; current</span><h3>Driveway Playbook &rarr;</h3></div>
+      <p class="small">Get legal and get paid. LLC, EIN, Florida sales tax on form DR-1, Broward County and City of Coral Springs business tax receipts, general liability <em>plus</em> garage keepers cover, and the Google profile. Costs, links and tick-boxes that remember what you have done.</p>
+    </a>
+
+    <a class="card" href="complaints.html" style="text-decoration:none;color:inherit">
+      <div class="etop"><span class="chip hot">Operating rules</span><h3>Complaint Map &rarr;</h3></div>
+      <p class="small">The benchmark competitor has <strong>5 bad reviews out of 585</strong> &mdash; and not one is about attitude. Every complaint is work called finished when it wasn't. Seven places to check before you say done, the rules that prevent each failure, a booking script, and website copy.</p>
+    </a>
+
+    <a class="card" href="tint-learning.html" style="text-decoration:none;color:inherit">
+      <div class="etop"><span class="chip fl">Trade + law</span><h3>Tint: Film, Law, Skill &rarr;</h3></div>
+      <p class="small">Every film type and which two to sell. The legal percentage for every window, car and SUV, read from the statutes &mdash; and why the meter reads darker than your roll. Eight illegal requests customers make and the words to refuse them. Twelve-week practice plan.</p>
+    </a>
+
+    <a class="card" href="film-suppliers.html" style="text-decoration:none;color:inherit">
+      <div class="etop"><span class="chip">Buying</span><h3>Film Suppliers &rarr;</h3></div>
+      <p class="small">Verified roll prices with cost per car worked out. Cheapest carbon is <strong>$19.59 a car</strong>, cheapest ceramic <strong>$30.79</strong>. Hand-cutting beats pre-cut by $55&ndash;85 a car. Reliability flags, and a costed first order.</p>
+    </a>
+
+  </div>
+</section>
+
+<section>
+  <div class="shead"><span class="num">&mdash;</span><h2>Where things stand</h2></div>
+  <div class="tablewrap">
+  <table>
+    <tbody>
+      <tr><td><strong>Service</strong></td><td>Mobile detailing now, rinseless-first. Window tint added once detailing pays for it.</td></tr>
+      <tr><td><strong>Base</strong></td><td>Coral Springs 33067 &mdash; Broward County. 20-minute radius: Parkland, Coconut Creek, Margate, Tamarac, west Boca, Deerfield.</td></tr>
+      <tr><td><strong>The wedge</strong></td><td>Every mobile tint competitor in the corridor is closed Saturday and Sunday &mdash; exactly when the car is in the driveway.</td></tr>
+      <tr><td><strong>The edge</strong></td><td>Not friendliness, and not speed. <strong>Finishing</strong>, proven in a walkaround before payment.</td></tr>
+      <tr><td><strong>Capital</strong></td><td>$3,500. Target ticket $250. Capacity 8&ndash;12 cars a week.</td></tr>
+      <tr><td><strong>Hard rule</strong></td><td>No garage, no tint. Film in an open driveway means dust under it, permanently.</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section>
+  <div class="shead"><span class="num">&mdash;</span><h2>Open</h2></div>
+  <div class="card amber">
+    <ul class="plain small">
+      <li><strong>Business name</strong> &mdash; still not picked. No city in it, no "Detailing" in it, .com free, free on Sunbiz. It blocks the LLC, and the LLC blocks the compliance labels.</li>
+      <li><strong>Confirm the Wiles Rd address</strong> is a residence you occupy and can film in &mdash; Google verification depends on it.</li>
+      <li><strong>Finish the review teardown</strong> &mdash; the two tint competitors matter most. Their complaints are installation mistakes, which is a list of what you are about to get wrong.</li>
+      <li><strong>Buy a VLT meter</strong> before the first tint car. Without it you are guessing, and guessing here is a criminal charge, not a ticket.</li>
+    </ul>
+  </div>
+</section>
+
+</div>
+
+<footer>
+  <p class="tiny">Working record, not legal or tax advice. Figures verified on the dates stated in each document &mdash; confirm prices and county fees by phone before spending.</p>
+</footer>
+
+</div>
